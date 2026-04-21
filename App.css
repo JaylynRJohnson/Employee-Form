@@ -96,3 +96,18 @@ a:hover {
   color: #7fe3ff;
   text-shadow: var(--accent-glow);
 }
+
+.page-title {
+  font-size: 42px;
+  color: #6fbff7; /* softer blue */
+  text-shadow:
+      0 0 4px #6fbff7,
+      0 0 8px #3a6f9b;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.page-container {
+  text-align: center;
+  margin-top: 40px;
+}
